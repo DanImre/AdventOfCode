@@ -12,7 +12,7 @@
 		<ProjectReference Include="..\AdventOfCode2023\AdventOfCode2023\AdventOfCode2023.csproj" />
 		<ProjectReference Include="..\AdventOfCode2024\AdventOfCode2024\AdventOfCode2024.csproj" />
 		<ProjectReference Include="..\AdventOfCode2025\AdventOfCode2025\AdventOfCode2025.csproj" />
-		<ProjectReference Include="..\AdventOfCode2026\AdventOfCode2026\AdventOfCode2026.csproj" />
+		<ProjectReference Include="..\AdventOfCode2026\AdventOfCode2026.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
