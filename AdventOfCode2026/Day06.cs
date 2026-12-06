@@ -16,7 +16,6 @@ namespace AdventOfCode2026
         /// New Idea: somehow strech the graph into a square
         /// We can do that by starting from a corner and going 1 distance from already seen ones
         /// </summary>
-        /// <param name="inputPath"></param>
         public void PartOne(string inputPath)
         {
             (int from, int[] to)[] s = File.ReadAllLines(inputPath)
@@ -98,8 +97,6 @@ namespace AdventOfCode2026
                     }
                 }
 
-
-            // test should be 4268
             long solution = square[n / 2][n / 2];
             Console.WriteLine($"The ID of the light which is exactly in the middle of the grid is {solution}!");
         }
@@ -253,7 +250,6 @@ namespace AdventOfCode2026
                     square = RotateSquareMatrixClockwise(square);
                 }
 
-            // test should be 4268
             Console.WriteLine($"The coordinates of the light with ID 2026 is {solutionIdPos!.Value.y},{solutionIdPos!.Value.x}!");
         }
 
