@@ -86,9 +86,6 @@ namespace AdventOfCode2026
         /// </summary>
         public void PartTwo(string inputPath)
         {
-            var asd = File.ReadAllLines(inputPath)[0]
-                .Split([' ', '[', ']'], StringSplitOptions.RemoveEmptyEntries).ToList();
-
             Func<long, long>[] instructions = File.ReadAllLines(inputPath)[0]
                 .Split([' ', '[', ']'], StringSplitOptions.RemoveEmptyEntries)
                 .Select<string, Func<long, long>>(button =>
