@@ -165,26 +165,5 @@ namespace AdventOfCode2026
             long solution = GetShortestPathLength(9, "T", Direction.LEFT, Direction.RIGHT);
             Console.WriteLine($"The fewest steps required to get from any empty space in the leftmost column to any empty space in the rightmost column is {solution}!");
         }
-
-        /// <summary>
-        /// We need from the back, and keep a list of every mundaneRoom that can cause the solution to be 2026,
-        /// Because these are additions and subtractions there shouldn't be that many at the end,
-        /// each instruction either leaves it as is or doubles the list's length.
-        /// 
-        /// Even with only doubling, its still a huge amount of numbers, -- At command: 128/194 with 609898270 items!
-        /// so we need to group them somehow,
-        /// or maybe there is a dp solution
-        /// 
-        /// Going with ranges: At command:
-        /// Each range is closed ex.: [1,10]
-        /// we start with (2026,2026) and after every passing we merge the ranges
-        /// runs ~35.1 seconds
-        /// </summary>
-        public void PartTwo(string inputPath)
-        {
-
-            int solution = 0;
-            Console.WriteLine($"The logistics software produces {solution} location IDs for item number 2026!");
-        }
     }
 }
